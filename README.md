@@ -19,6 +19,12 @@ I trained in visual communication design in İstanbul, with an Erasmus year in H
 - Design direction comes first. Code waits until the direction is right.
 - Nothing ships unmeasured: analytics, structured data, and every old URL redirected.
 
+**Open source**
+
+- **[small-business-workflow](https://github.com/amercans/small-business-workflow)**: a self-hosted workflow panel for small teams. Leave, expenses, advances, purchases, approvals, inventory and invoices on Cloudflare Workers, D1 and R2. Email sign-up, roles, TRY/USD/EUR, English and Turkish.
+- **[markdown-memory-mcp](https://github.com/amercans/markdown-memory-mcp)**: semantic recall for a Markdown memory vault. A Claude Code hook that brings back the right notes, a vault linter and an MCP server. Runs locally, works across languages.
+- **[nas-on-click](https://github.com/amercans/nas-on-click)**: click-to-mount NAS shares on macOS, on the local network or through Cloudflare WARP, with signed self-updates.
+
 **Right now:** building a native Google Chat client for macOS, and the internal tools a creative studio runs on.
 
 **Stack**
@@ -56,6 +62,6 @@ I trained in visual communication design in İstanbul, with an Erasmus year in H
 ![TikTok Ads](https://img.shields.io/badge/TikTok_Ads-000000?style=flat-square&logo=tiktok&logoColor=white)
 ![Pinterest Ads](https://img.shields.io/badge/Pinterest_Ads-BD081C?style=flat-square&logo=pinterest&logoColor=white)
 
-Small things in the open: [nas-on-click](https://github.com/amercans/nas-on-click) · [watercolor-family-print-generator](https://github.com/amercans/watercolor-family-print-generator) · [pythagorean-numerology](https://github.com/amercans/pythagorean-numerology)
+Small things in the open: [watercolor-family-print-generator](https://github.com/amercans/watercolor-family-print-generator) · [pythagorean-numerology](https://github.com/amercans/pythagorean-numerology)
 
 [LinkedIn](https://www.linkedin.com/in/ahmet-mercan/)
