@@ -6,28 +6,41 @@ Creative Technologist at **SM Creative**, İstanbul.
 
 I trained in visual communication design in İstanbul, with an Erasmus year in Hungary, and started out in digital media at Project Medya. Then I went abroad: SEO and social media at AND Telecom in Thessaloniki, and senior SEO at DOPE Studio in Athens, named Indie Digital Agency of the Year. Back in İstanbul, I ran digital media at DİAS Teknoloji, covering ads, brand and content, and led its design and video work. Now I run the whole thing: art direction, motion, code, launch, with AI working as part of the studio.
 
-**What I make**
+#### What I Make
 
 - **Websites that move.** Brand, corporate and cultural sites, and product launches. Multilingual, built around motion and scroll, and ready for search from day one.
-- **Products people use.** Web portals and a consumer mobile app, from Figma to working Next.js prototypes.
+- **Products people use.** Web portals, a consumer mobile app and an Android TV app, from Figma to working code.
 - **Tools teams rely on.** Internal portals, inventory tracking and the automations that end repetitive work. Built on Cloudflare Workers, D1, R2 and Access.
 - **Films with AI.** Product videos made with Higgsfield, Kling and Seedance.
+- **Skills for AI agents.** The memory and art-direction skills that let agents work as part of the studio.
 - **Search and data.** It's where I started, so it shows up in everything I ship.
 
-**How I work**
+#### How I Work
 
 - Design direction comes first. Code waits until the direction is right.
 - Nothing ships unmeasured: analytics, structured data, and every old URL redirected.
 
-**Open source**
+#### Open Source
+
+<a href="https://github.com/amercans/cue"><img src="https://raw.githubusercontent.com/amercans/cue/main/docs/screenshots/mode-open.jpg" width="100%" alt="Cue on Android TV: the For You screen with the taste switch open"></a>
+
+**Apps**
+
+- **[cue](https://github.com/amercans/cue)**: an Android TV app that puts every streaming service you pay for in one catalog, ranked by your taste at the distance you choose: Spot on, Nearby or Far out. IMDb and Rotten Tomatoes scores on every title, and one button that opens it in its own app. Kotlin and Jetpack Compose.
+
+**For AI Agents**
+
+- **[presentation-taste](https://github.com/amercans/presentation-taste)**: a skill that teaches an AI agent to art-direct presentations. It plans what each slide should do, gives content its shape (a timeline, a single number, a toned photo) and checks the rendered slides before anyone sees them.
+- **[markdown-memory-mcp](https://github.com/amercans/markdown-memory-mcp)**: semantic recall for a Markdown memory vault. A Claude Code hook that brings back the right notes, a vault linter and an MCP server. Runs locally, works across languages.
+
+**Tools**
 
 - **[small-business-workflow](https://github.com/amercans/small-business-workflow)**: a self-hosted workflow panel for small teams. Leave, expenses, advances, purchases, approvals, inventory and invoices on Cloudflare Workers, D1 and R2. Email sign-up, roles, TRY/USD/EUR, English and Turkish.
-- **[markdown-memory-mcp](https://github.com/amercans/markdown-memory-mcp)**: semantic recall for a Markdown memory vault. A Claude Code hook that brings back the right notes, a vault linter and an MCP server. Runs locally, works across languages.
 - **[nas-on-click](https://github.com/amercans/nas-on-click)**: click-to-mount NAS shares on macOS, on the local network or through Cloudflare WARP, with signed self-updates.
 
 **Right now:** building a native Google Chat client for macOS, and the internal tools a creative studio runs on.
 
-**Stack**
+#### Stack
 
 ![Astro](https://img.shields.io/badge/Astro-0C1222?style=flat-square&logo=astro&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
@@ -42,11 +55,14 @@ I trained in visual communication design in İstanbul, with an Erasmus year in H
 ![n8n](https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white)
 ![Resend](https://img.shields.io/badge/Resend-000000?style=flat-square&logo=resend&logoColor=white)
 ![Swift](https://img.shields.io/badge/Swift-F05138?style=flat-square&logo=swift&logoColor=white)
+![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white)
+![Jetpack Compose](https://img.shields.io/badge/Jetpack_Compose-4285F4?style=flat-square&logo=jetpackcompose&logoColor=white)
+![Android TV](https://img.shields.io/badge/Android_TV-3DDC84?style=flat-square&logo=android&logoColor=white)
 ![Bash](https://img.shields.io/badge/Bash-1F2328?style=flat-square&logo=gnubash&logoColor=white)
 ![Figma](https://img.shields.io/badge/Figma-1E1E1E?style=flat-square&logo=figma&logoColor=white)
 ![Claude](https://img.shields.io/badge/Claude_Code-D97757?style=flat-square&logo=claude&logoColor=white)
 
-**Marketing**
+#### Marketing
 
 ![Google Analytics 4](https://img.shields.io/badge/Google_Analytics_4-E37400?style=flat-square&logo=googleanalytics&logoColor=white)
 ![Google Search Console](https://img.shields.io/badge/Search_Console-458CF5?style=flat-square&logo=googlesearchconsole&logoColor=white)
