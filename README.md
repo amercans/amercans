@@ -38,7 +38,7 @@ I trained in visual communication design in İstanbul, with an Erasmus year in H
 - **[small-business-workflow](https://github.com/amercans/small-business-workflow)**: a self-hosted workflow panel for small teams. Leave, expenses, advances, purchases, approvals, inventory and invoices on Cloudflare Workers, D1 and R2. Email sign-up, roles, TRY/USD/EUR, English and Turkish.
 - **[nas-on-click](https://github.com/amercans/nas-on-click)**: click-to-mount NAS shares on macOS, on the local network or through Cloudflare WARP, with signed self-updates.
 
-**Right now:** building a native Google Chat client for macOS, and the internal tools a creative studio runs on.
+**Right now:** building Cue, an Android TV app that ranks every streaming service you pay for by your taste, and the internal tools a creative studio runs on.
 
 #### Stack
 
